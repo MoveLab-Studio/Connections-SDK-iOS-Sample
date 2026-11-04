@@ -1,5 +1,5 @@
 {
-  "originHash" : "dcd6610f1e7461ff2c3582fd176327e42ae52f19713ddf714f6d523a9a3822c4",
+  "originHash" : "80e82818f1441a0a3a1ab1051e3238168b1a444e8b5bb626071996f2aa7eb3ef",
   "pins" : [
     {
       "identity" : "bluetooth-ios",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MoveLab-Studio/Connections-SDK-Apple-Distribution.git",
       "state" : {
-        "branch" : "3.18.2",
-        "revision" : "05cb5210767952f91ab5da246d059e5c0cd1a63a"
+        "branch" : "3.19.0",
+        "revision" : "1e5f11535ebf18113a136a769dc856ce5f7f6ed8"
       }
     },
     {
