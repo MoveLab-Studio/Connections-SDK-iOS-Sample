@@ -7,17 +7,19 @@ import PackageDescription
 
     let packageSettings = PackageSettings(
         productTypes: [:],
-        // Xcode 27 no longer supports the iOS 12 deployment target these dependencies declare.
+        // Xcode 27 no longer supports the old deployment targets (iOS 12, 13) these dependencies declare.
         targetSettings: Dictionary(
             uniqueKeysWithValues: [
                 "AsyncAlgorithms",
                 "Bluetooth-iOS",
                 "Cancellation",
+                "iOSMcuManagerLibrary",
                 "ContainersPreview",
                 "DequeModule",
                 "InternalCollectionsUtilities",
                 "Logging",
                 "OrderedCollections",
+                "SwiftCBOR",
                 "Units",
             ].map { ($0, .settings(base: ["IPHONEOS_DEPLOYMENT_TARGET": "15.0"])) }
         )
@@ -31,7 +33,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/MoveLab-Studio/Connections-SDK-Apple-Distribution.git",
-            revision: "3.19.0"
+            revision: "3.20.0"
         ),
         .package(
             url: "https://github.com/MoveLab-Studio/Domain-iOS.git",
