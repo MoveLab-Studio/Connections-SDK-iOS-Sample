@@ -33,7 +33,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/MoveLab-Studio/Connections-SDK-Apple-Distribution.git",
-            revision: "3.20.0"
+            revision: "3.20.1"
         ),
         .package(
             url: "https://github.com/MoveLab-Studio/Domain-iOS.git",
